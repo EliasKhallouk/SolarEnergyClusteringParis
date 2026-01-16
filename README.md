@@ -89,7 +89,8 @@ SolarEnergyClusteringParis/
 │   └── Paris_pvwatts_hourly.csv          # Dataset brut
 │
 ├── analyse_preliminaire.ipynb            # Notebook d'analyse statistique
-├── analyse_production_solaire_paris.png  # Visualisations générées
+├── analyse_production_solaire_paris.png  # Visualisations de production
+├── boxplots_valeurs_aberrantes.png       # Visualisations des outliers
 └── README.md                             # Ce fichier
 ```
 
@@ -141,13 +142,21 @@ pip install pandas numpy matplotlib seaborn jupyter
 
 ## 📊 Visualisations
 
-Le notebook génère 6 graphiques complémentaires :
-1. **Production journalière totale sur l'année** : Tendance annuelle avec identification des jours extrêmes
-2. **Production totale par mois** : Comparaison mensuelle en barres
-3. **Production moyenne journalière par mois** : Évolution de la saisonnalité
-4. **Distribution de la production horaire** : Histogramme des valeurs > 0
-5. **Production moyenne par heure de la journée** : Pattern journalier
-6. **Heatmap mois × heure** : Visualisation 2D des patterns spatio-temporels
+Le notebook génère **10 graphiques professionnels** répartis en deux ensembles :
+
+### Visualisations des Valeurs Aberrantes (Boxplots)
+1. **Distribution globale avec outliers** : Boîte à moustaches montrant les 1,227 valeurs aberrantes
+2. **Distribution mensuelle** : Boxplots par mois révélant la saisonnalité (hiver vs été)
+3. **Distribution horaire** : Pattern de production journalier (8h-18h)
+4. **Comparaison avant/après nettoyage** : Impact de la suppression des outliers
+
+### Visualisations de l'Analyse de Production
+5. **Production journalière totale sur l'année** : Tendance annuelle avec identification des jours extrêmes
+6. **Production totale par mois** : Comparaison mensuelle en barres
+7. **Production moyenne journalière par mois** : Évolution de la saisonnalité
+8. **Distribution de la production horaire** : Histogramme des valeurs > 0
+9. **Production moyenne par heure de la journée** : Pattern journalier
+10. **Heatmap mois × heure** : Visualisation 2D des patterns spatio-temporels
 
 ---
 
